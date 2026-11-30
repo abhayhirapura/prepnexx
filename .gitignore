@@ -1,0 +1,14 @@
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/.next/
+*.pem
+*.key
+.DS_Store
+**/.vercel/
+**/.render/
+**/.npmrc
+**/.netrc
+*.p12
+*.pfx

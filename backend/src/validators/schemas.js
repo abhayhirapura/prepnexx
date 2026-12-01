@@ -39,7 +39,7 @@ const validate = (schema) => (req, res, next) => {
   } catch (error) {
     return res.status(400).json({
       message: 'Validation failed',
-      errors: error.errors ? error.errors.map(e => ({ field: e.path.join('.'), message: e.message })) : error.message
+      errors: error.issues ? error.issues.map(e => ({ field: e.path.join('.'), message: e.message })) : error.message
     });
   }
 };

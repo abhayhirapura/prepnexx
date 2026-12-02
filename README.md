@@ -1,3 +1,7 @@
+[Live demo](https://prepnexx.vercel.app/)
+
+To work locally, clone `https://github.com/abhayhirapura/prepnexx.git`, enter the `prepnexx` directory, and run the backend and frontend steps below in separate terminals. Use Node.js and npm and configure the service credentials from the example environment files.
+
 # PrepNexx — AI-Powered Career Development & Placement Ecosystem
 
 PrepNexx is an all-in-one AI career accelerator and interview preparation platform built with Next.js, Express, MongoDB Atlas, Clerk Authentication, Groq AI, and WebRTC.
